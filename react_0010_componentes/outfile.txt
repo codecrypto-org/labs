@@ -1,0 +1,9 @@
+bun test v1.0.30 (1424a196)
+
+index.test.tsx:
+(pass) Hello Component > evento en react [12.71ms]
+
+ 1 pass
+ 0 fail
+ 1 expect() calls
+Ran 1 tests across 1 files. [183.00ms]
